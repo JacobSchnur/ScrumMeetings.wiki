@@ -1,7 +1,7 @@
-# Secret Shoppers
-# Scrum Meeting #1
-# CSC4111
-# 2/2/2021
+Secret Shoppers
+Scrum Meeting #1
+CSC4111
+2/2/2021
 
 # Assignment 2 Overview
 ## UML Diagram-Part 1
