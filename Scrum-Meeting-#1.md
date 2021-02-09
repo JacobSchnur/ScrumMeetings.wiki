@@ -1,36 +1,36 @@
-Secret Shoppers
-Scrum Meeting #1
-CSC4111
-2/2/2021
+# Secret Shoppers
+# Scrum Meeting #1
+# CSC4111
+# 2/2/2021
 
-Assignment 2 Overview
-UML Diagram-Part 1
-•	Talk about what a UML diagram looks like and how it relates to our project.
-•	We have 4 main stakeholders.
-o	Split it up to one stakeholder each.
-o	Then the fifth person can make everything link together
-o	Justin-Link Everything
-o	Kris-Family
-o	Fardus-New Shoppers
-o	Adrian-Restaurant Chains
-o	Jacob-Grocery Shoppers
-•	To add more detail can use the extend function.
-•	Try to finish this part by Monday (2/8/2021, gives us extra time to learn react native)
-o	Individual parts done by Monday.
-o	Any program works to make it word, photoshop, ect. Work best.
+# Assignment 2 Overview
+## UML Diagram-Part 1
+* •	Talk about what a UML diagram looks like and how it relates to our project.
+* •	We have 4 main stakeholders.
+* * o	Split it up to one stakeholder each.
+* * o	Then the fifth person can make everything link together
+* * o	Justin-Link Everything
+* * o	Kris-Family
+* * o	Fardus-New Shoppers
+* * o	Adrian-Restaurant Chains
+* * o	Jacob-Grocery Shoppers
+* •	To add more detail can use the extend function.
+* •	Try to finish this part by Monday (2/8/2021, gives us extra time to learn react native)
+* * o	Individual parts done by Monday.
+* * o	Any program works to make it word, photoshop, ect. Work best.
 *Meeting Tuesday 2/9/2021 12pm*
-Usecase-Part 2
-•	Discuss Story Ideas and assign them so we do not choose the same.
-o	Justin-Story of a charity that does events (food drive)
-o	Kris- Story about a family
-o	Fardus- Story about a new shopper
-o	Adrian- Story about a restaurant chain
-o	Jacob- Grocery shopper
-Activity Diagram-Part 3
-•	Individual no big discussion on this
-Project Start
-•	Using React Native
-o	Learn how react native works so we can start to focus on the project.
-o	On Tuesday we will be talking more about our approach to using react native
-o	Ex: Find out the IDE to use and how we are going to tackle it
+## Usecase-Part 2
+* •	Discuss Story Ideas and assign them so we do not choose the same.
+* * o	Justin-Story of a charity that does events (food drive)
+* * o	Kris- Story about a family
+* * o	Fardus- Story about a new shopper
+* * o	Adrian- Story about a restaurant chain
+* * o	Jacob- Grocery shopper
+## Activity Diagram-Part 3
+* •	Individual no big discussion on this
+## Project Start
+* •	Using React Native
+* * o	Learn how react native works so we can start to focus on the project.
+* * o	On Tuesday we will be talking more about our approach to using react native
+* * o	Ex: Find out the IDE to use and how we are going to tackle it
 
